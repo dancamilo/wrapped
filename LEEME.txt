@@ -1,0 +1,3 @@
+fotos/ -> 1.jpg 2.jpg 3.jpg poema.jpg
+audio/ -> voz.mp3
+Edita config.js. Los nombres distinguen mayúsculas.

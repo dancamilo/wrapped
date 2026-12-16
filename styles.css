@@ -1,0 +1,20 @@
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#0d2b24}
+body{font:500 1.05rem/1.5 Nunito,sans-serif;display:grid;place-items:center}
+main{position:relative;width:min(100%,430px);height:100dvh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:1rem;padding:3.5rem 1.75rem;cursor:pointer;background:var(--bg);color:var(--fg)}
+h1{font:700 2.5rem/1.1 Fraunces,serif}
+.big{font:700 5rem/1 Fraunces,serif}
+.carta{font:italic 1.3rem/1.6 Fraunces,serif;text-align:left;white-space:pre-line}
+figure{background:#fff;color:#222;padding:.6rem .6rem .8rem;rotate:-3deg;width:85%}
+img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#ddd}
+#barras{position:absolute;top:calc(env(safe-area-inset-top) + .8rem);left:1rem;right:1rem;display:flex;gap:4px}
+#barras i{flex:1;height:3px;background:currentColor;opacity:.25}
+#barras i.on{opacity:1}
+#escena{display:contents}
+#escena>*{animation:entra .5s both}
+@keyframes entra{from{opacity:0;translate:0 12px}}
+@media(prefers-reduced-motion:reduce){#escena>*{animation:none}}
+.nota{background:#fffbe8;color:#3a2a12;padding:.6rem 1rem;rotate:2deg;font:italic 1rem/1.4 Fraunces,serif}
+.lienzo{position:absolute;inset:0;background:#222 center/cover;display:flex;align-items:flex-end;padding:3rem 1.75rem}
+.lienzo::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,#000d)}
+.poema{position:relative;width:100%;max-height:100%;overflow:auto;color:#fff;text-align:left;white-space:pre-line;font:italic 1.25rem/1.6 Fraunces,serif}
