@@ -6,13 +6,13 @@ const ABRE = null; // ej: "2026-12-24T00:00:00-05:00"
 const PORTADA = {};
 const INICIO  = {nota:"Este año fue mejor contigo." };
 const CIFRAS = [
-  { numero:"24",    texto:"Citas que tuvimos",nota:"Y quiero muchas más." },
-  { numero:"1.240", texto:"Besos (aproximados)",},
+  { numero:"19",    texto:"Salidas que tuvimos",nota:"" },
+  { numero:"1.979", texto:"Te amoos (aproximados)",},
 ];
 const RECUERDOS = [
-  { foto:"1.jpg", texto:"El día que...",nota:"Escribe aquí tu nota." },
-  { foto:"2.jpg", texto:"Nuestro viaje a...",},
-  { foto:"3.jpg", texto:"Esa noche en...",},
+  { foto:"dia.jpg", texto:"El día que comenzo",nota:"Nuestro 2026" },
+  { foto:"cota.jpg", texto:"Nuestro viaje a...",},
+  { foto:"noche.jpg", texto:"Esa noche en...",},
 ];
 const CARTA = {texto:"Feliz Navidad.\nGracias por este año." };
 const POEMA = {
