@@ -9,6 +9,26 @@ const pantallas = [
   { c:verde, poema:true, html:`<div class="lienzo" style="background-image:url('fotos/${POEMA.imagen}')"><p class="poema"></p></div>` },
 ];
 
+const lista = l => `<ul class="lista">${l.map(t=>`<li>${t}</li>`).join("")}</ul>`;
+// los paneles nuevos van antes de la carta y el poema
+pantallas.splice(-2, 0,
+  ...ALBUMES.map((p,n)=>({ c:[verde,oro,rojo][n%3], html:`<h1>${p.titulo}</h1><div class="album">${p.fotos.map(f=>`<img src="fotos/${f}" alt="${f}">`).join("")}</div>${nota(p)}` })),
+  { c:crema, html:`<h1>Donde hemos estado 🗺️</h1><div id="mapa"></div>` },
+  { c:oro, html:`<h1>Frases patrimonio</h1>${lista(FRASES)}` },
+  { c:verde, html:`<h1>Cosas que hemos aprendido</h1>${lista(APRENDIDO)}` },
+);
+
+function mapa(){
+  const el=document.getElementById("mapa");
+  if(!el) return;
+  el.onclick=e=>e.stopPropagation(); // tocar el mapa no cambia de página
+  if(!window.L){ el.innerHTML=lista(LUGARES.map(p=>p.nombre)); return; }
+  const m=L.map(el);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap"}).addTo(m);
+  const marcas=LUGARES.map(p=>L.circleMarker([p.lat,p.lng],{color:"#a4243b",fillOpacity:.8}).bindPopup(p.nombre).addTo(m));
+  m.fitBounds(L.featureGroup(marcas).getBounds().pad(.2));
+}
+
 const main=document.querySelector("main"), escena=document.getElementById("escena"), barras=document.getElementById("barras");
 const voz=new Audio();
 let i=0, reloj;
@@ -32,6 +52,7 @@ function pinta(){
   clearInterval(reloj); voz.pause(); voz.removeAttribute("src"); voz.load();
   main.style.setProperty("--bg",s.c[0]); main.style.setProperty("--fg",s.c[1]);
   escena.innerHTML=s.html;
+  mapa();
   barras.innerHTML=pantallas.map((_,n)=>`<i class="${n<=i?"on":""}"></i>`).join("");
   barras.style.zIndex=1;
 }
