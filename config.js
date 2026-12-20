@@ -6,7 +6,7 @@ const ABRE = null; // ej: "2026-12-24T00:00:00-05:00"
 const PORTADA = {};
 const INICIO  = {nota:"Este año fue mejor contigo." };
 const CIFRAS = [
-  { numero:"19",    texto:"Salidas que tuvimos",nota:"" },
+  { numero:"1.321", texto:"Veces que nos perdonamos",nota:"" },
   { numero:"1.979", texto:"Te amoos (aproximados)",},
 ];
 const RECUERDOS = [
