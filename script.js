@@ -14,7 +14,7 @@ const lista = l => `<ul class="lista">${l.map(t=>`<li>${t}</li>`).join("")}</ul>
 pantallas.splice(-2, 0,
   ...ALBUMES.map((p,n)=>({ c:[verde,oro,rojo][n%3], html:`<h1>${p.titulo}</h1><div class="album">${p.fotos.map(f=>`<img src="fotos/${f}" alt="${f}">`).join("")}</div>${nota(p)}` })),
   { c:crema, html:`<h1>Donde hemos estado 🗺️</h1><div id="mapa"></div>` },
-  { c:oro, html:`<h1>Frases patrimonio</h1>${lista(FRASES)}` },
+  { c:oro, html:`<h1>Frases patrimonio</h1>${typeof FRASE_IMAGEN!=="undefined"&&FRASE_IMAGEN?`<figure class="suelta"><img src="fotos/${FRASE_IMAGEN}" alt="Frase patrimonio"></figure>`:""}${lista(FRASES)}` },
   { c:verde, html:`<h1>Cosas que hemos aprendido</h1>${lista(APRENDIDO)}` },
 );
 
