@@ -10,5 +10,5 @@ const LUGARES = [
   { nombre:"Lugar 3", lat:4.6022123974417815, lng:-74.0720833850205 },
   { nombre:"Lugar 4", lat:4.683338404478284, lng:-74.11699256377513 },
 ];
-const FRASES = ["«Escribe aquí una frase muy nuestra»", "«Y otra más»"];
-const APRENDIDO = ["A escucharnos", "A tenernos paciencia", "Escribe otra cosa"];
+const FRASES = ["«Que te pasa maria PAAAAZ»", "«Detente Jochis»"];
+const APRENDIDO = ["Aprender a perdonar", "Escucharnos cuando nos equivocamos", "Elegirnos todos los días"];

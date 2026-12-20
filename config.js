@@ -14,7 +14,7 @@ const RECUERDOS = [
   { foto:"cota.jpg", texto:"Nuestro viaje a...",},
   { foto:"noche.jpg", texto:"Esa noche en...",},
 ];
-const CARTA = {texto:"Feliz Navidad.\nGracias por este año." };
+const CARTA = {texto:"Feliz Mesesario y proximamente Navidad mi niña.\nGracias por este año." };
 const POEMA = {
   imagen:"poema.jpg",   // en /fotos
   voz:"voz.mp3",        // tu narración, en /audio
