@@ -17,7 +17,7 @@ img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#ddd}
 .nota{background:#fffbe8;color:#3a2a12;padding:.6rem 1rem;rotate:2deg;font:italic 1rem/1.4 Fraunces,serif}
 .lienzo{position:absolute;inset:0;background:#222 center/cover;display:flex;align-items:flex-end;padding:3rem 1.75rem}
 .lienzo::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,#000d)}
-.poema{position:relative;width:100%;max-height:100%;overflow:auto;color:#fff;text-align:left;white-space:pre-line;font:italic 1.25rem/1.6 Fraunces,serif}
+.poema{position:relative;width:100%;max-height:100%;overflow:auto;color:#fff;text-align:left;white-space:pre-line;font:italic 1.05rem/1.6 Fraunces,serif}
 .album{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;width:100%;min-height:0;overflow:auto}
 .album img{aspect-ratio:1}
 .album img:only-child{grid-column:1/-1}
