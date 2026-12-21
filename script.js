@@ -18,6 +18,9 @@ pantallas.splice(-2, 0,
   { c:verde, html:`<h1>Cosas que hemos aprendido</h1>${lista(APRENDIDO)}` },
 );
 
+// aviso de audífonos justo antes del poema (la última página)
+pantallas.splice(-1, 0, { c:rojo, html:`<div class="big">🎧</div><h1>Antes de seguir, ${ELLA}</h1><p>Para la siguiente página, ponte tus audífonos para escuchar el mensaje que te dejé.</p><p>Cuando estés lista, toca la pantalla.</p>` });
+
 function mapa(){
   const el=document.getElementById("mapa");
   if(!el) return;
